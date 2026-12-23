@@ -1,0 +1,15 @@
+{
+  "real_events": 2622668,
+  "events_received": 2711442,
+  "workers_killed": 180,
+  "server_kills": 35,
+  "replies_lost": 272,
+  "duplicates_ignored": 80747,
+  "broken_set_aside": 8027,
+  "fixed_and_sent_again": 7716,
+  "seconds": 182.1,
+  "events_per_second": 14892,
+  "stored_views_match_file": true,
+  "hourly_totals_match_file": true,
+  "events_unaccounted_for": 0
+}
